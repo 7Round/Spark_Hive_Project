@@ -1,0 +1,8 @@
+# 忽略掉生成的模拟数据文件
+*.json
+*.csv
+# 忽略 Spark 运行产生的临时文件夹
+spark-temp/
+# 忽略 Python 缓存
+__pycache__/
+.vscode/
