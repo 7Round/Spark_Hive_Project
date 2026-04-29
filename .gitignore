@@ -6,3 +6,6 @@ spark-temp/
 # 忽略 Python 缓存
 __pycache__/
 .vscode/
+*.parquet
+*.parquet/
+ecommerce_behavior_logs.parquet/
